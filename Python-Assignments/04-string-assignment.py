@@ -486,6 +486,66 @@ for i in string1_split:
     new_sentence = new_sentence + new_word + " "
 print(f"{new_sentence}")
 
+# Question 47: Check if string is a valid IPv4 address: "192.168.1.1"
+print("\nQuestion 47: Check if string is a valid IPv4 address: '192.168.1.1'")
+# Your code here
+address = '192.168.1.1'
+number = '1234567890'
+address_split = address.split('.')
+if len(address_split) == 4:
+    valid = True
+    for i in address_split:
+        if i not in number :
+            valid = False
+        else:
+            valid = True
+else:
+   valid = False
+if valid:
+    print("Valid IPV4 address")
+else:
+    print("not valid IPV4 address")
+
+# Question 48: Find all substrings of "abc"
+print("\nQuestion 48: Find all substrings of 'abc'")
+# Your code here
+c = 'abc'
+for i in range(len(c)):
+    for j in range(i + 1, len(c) + 1):
+        print(c[i:j])
+        
+# Question 49: Convert "hello world" to ROT13 encoding
+print("\nQuestion 49: Convert 'hello world' to ROT13 encoding")
+# Your code here
+#What is ROT13?
+#ROT13 means shifting each alphabet letter by 13 positions.
+#For example:
+#- a → n
+#- b → o
+#- c → p
+#- h → u
+string = "hello world"
+alphabet = "abcdefghijklmnopqrstuvwxyz"
+result = ""
+for i in string:
+    if i in alphabet:
+        position = alphabet.index(i)
+        new_position = (position + 13) % 26
+        result = result + alphabet[new_position]
+    else:
+        result = result + i
+print(result)
+
+# Question 50: Check if string is a valid credit card number: "4532015112830366"
+print("\nQuestion 50: Check if string is a valid credit card number: '4532015112830366'")
+# Your code here 
+card_number = '4532015112830366'
+if card_number.isdigit() and len(card_number) == 16:
+    print("Valid credit card number")
+else:
+   print("Invalid credit card number")
+
+
 
         
 
