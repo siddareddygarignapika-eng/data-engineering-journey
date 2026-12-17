@@ -142,5 +142,353 @@ for i in string:
        count = count + 1
 print(f"Count consonants in 'Hello World' is : {count}")
 
+# Question 15: Find the longest word in "Python is a programming language"
+print("\nQuestion 15: Find the longest word in 'Python is a programming language'")
+# Your code here
+skill = 'Python is a programming language'
+skill_split = skill.split()
+length = 0 
+longest_word = '' 
+for i in skill_split:
+    if len(i) > length:
+        length = len(i)
+        longest_word = i 
+print(f"The longest word in 'Python is a programming language' is : {longest_word}")
 
-       
+# Question 16: Remove all punctuation from "Hello, World! How are you?"
+print("\nQuestion 16: Remove all punctuation from 'Hello, World! How are you?'")
+# Your code here
+greetings = 'Hello, World! How are you?'
+punctuation = '!?$#&^@'
+for i in punctuation:
+    greetings =greetings.replace(i,'')
+print(f"Remove all punctuation from 'Hello, World! How are you?': {greetings}")
+
+# Question 17: Check if string starts with "Python"
+print("\nQuestion 17: Check if string starts with 'Python'")
+# Your code here
+name = 'Python'
+check = name.startswith('Python')
+print(f"if string starts with 'Python' is : {check}")
+
+# Question 18: Find the index of first occurrence of 'o' in "Hello World"
+print("\nQuestion 18: Find the index of first occurrence of 'o' in 'Hello World'")
+# Your code here
+name = 'Hello World'
+check_1_char = name.index('o')
+print(f"Find the index of first occurrence of 'o' in 'Hello World' is : {check_1_char}")
+
+# Question 19: Split string "apple,banana,orange" by comma
+print("\nQuestion 19: Split string 'apple,banana,orange' by comma")
+# Your code here
+fruits = 'apple,banana,orange'
+fruits_split = fruits.split(',')
+print(f"Split string 'apple,banana,orange' by comma is: {fruits_split}")
+
+# Question 20: Join list ['Python', 'is', 'awesome'] with spaces
+print("\nQuestion 20: Join list ['Python', 'is', 'awesome'] with spaces")
+# Your code here
+learn = ['Python', 'is', 'awesome']
+learn_join = ' '.join(learn)
+print(f"Join list ['Python', 'is', 'awesome'] with spaces: {learn_join}")
+
+# Question 21: Check if string contains only digits: "12345"
+print("\nQuestion 21: Check if string contains only digits: '12345'")
+# Your code here
+string = '12345'
+num = '1234567890'
+count = 0
+for i in string:
+    if i in num:
+        count = count + 1 
+if count == len(string):
+   print(f"string contains only digits: '{string}'")
+else:
+   print(f"string contains digits and alphabets: '{string}'")
+
+# Question 22: Check if string contains only letters: "HelloWorld"
+print("\nQuestion 22: Check if string contains only letters: 'HelloWorld'")
+# Your code here
+string = 'Helloworld'
+check = string.isalpha()
+print(f"Check if string contains only letters: 'HelloWorld' is {check}")
+
+# Question 23: Convert "hello world" to "hElLo WoRlD" (alternating case)
+print("\nQuestion 23: Convert 'hello world' to 'hElLo WoRlD' (alternating case)")
+# Your code here
+string = 'hello world'
+new_string = ''
+count = 0 
+for i in string:
+    if i == ' ':
+        new_string = new_string + i        
+    elif count%2 == 0:
+       new_string = new_string +i.lower()
+       count = count + 1
+    else:
+      new_string = new_string +i.upper()
+      count = count + 1
+print(f"Convert 'hello world' to 'hElLo WoRlD' is {new_string}")
+
+# Question 24: Find all positions of 'a' in "banana"
+print("\nQuestion 24: Find all positions of 'a' in 'banana'")
+# Your code here
+fruit = 'banana'
+for i in range(len(fruit)):
+    if fruit[i] == 'a':
+       print(f"positions of 'a' in 'banana' is: {i}")
+
+# Question 25: Remove leading and trailing whitespace from "  Hello World  "
+print("\nQuestion 25: Remove leading and trailing whitespace from '  Hello World  '")
+# Your code here
+name = '  Hello World  '
+name_strip = name.strip()
+print(f"Remove leading and trailing whitespace from '  Hello World  'is {name_strip}")
+
+# Question 26: Check if string ends with "ing": "programming"
+print("\nQuestion 26: Check if string ends with 'ing': 'programming'")
+# Your code here
+name = 'programming'
+name_ends = name.endswith('ing')
+print(f"Check if string ends with 'ing': 'programming' is : {name_ends}")
+
+# Question 27: Replace first occurrence of 'o' with '0' in "Hello World"
+print("\nQuestion 27: Replace first occurrence of 'o' with '0' in 'Hello World'")
+# Your code here
+name = 'Hello World'
+name_replace = name.replace('o','0',1)
+print(f"Replace first occurrence of 'o' with '0' in 'Hello World' is {name_replace}")
+
+# Question 28: Find the shortest word in "Python is a programming language"
+print("\nQuestion 28: Find the shortest word in 'Python is a programming language'")
+# Your code here
+sentence = 'Python is a programming language'
+sentence_split = sentence.split()
+length = len(sentence)
+shortest_word = ''
+for i in sentence_split:
+    if len(i) < length :
+       length = len(i)
+       shortest_word = i 
+print(f"the shortest word in 'Python is a programming language' : {shortest_word}")
+
+# Question 29: Count words that start with 'p' in "Python programming is powerful"
+print("\nQuestion 29: Count words that start with 'p' in 'Python programming is powerful'")
+# Your code here
+skill = 'Python programming is powerful'
+skill_split = skill.split()
+count = 0 
+for i in skill_split:
+    if i.startswith(('p','P')):
+       count = count + 1
+print(f"Count words that start with 'p' in 'Python programming is powerful' is {count}")
+
+# Question 30: Reverse words in "Hello World Python"
+print("\nQuestion 30: Reverse words in 'Hello World Python'")
+# Your code here
+skill = 'Hello World Python'
+skill_list = skill.split()
+skill_reverse = skill_list[2] + ' ' + skill_list[1] + ' ' + skill_list[0]
+print(f"Reverse words in 'Hello World Python' is : {skill_reverse}")
+
+# Question 31: Check if string is a valid email format: "user@example.com"
+print("\nQuestion 31: Check if string is a valid email format: 'user@example.com'")
+# Your code here
+email = 'user@example.com'
+if '@' in email and '.' in email:
+    print("Valid email format")
+else:
+    print("Not Valid email format")
+
+# Question 32: Extract domain from "https://www.example.com/path"
+print("\nQuestion 32: Extract domain from 'https://www.example.com/path'")
+# Your code here
+url = 'https://www.example.com/path'
+url_split = url.split('/')
+url_final = url_split[2]
+print(f"Extracted domain is  :{url_final}")
+
+# Question 33: Count lines in multi-line string
+print("\nQuestion 33: Count lines in multi-line string")
+# Your code here
+text = """Hello World
+Python Programming
+Data Engineering
+Learning Python"""
+lines = text.splitlines()
+count = len(lines)
+print(f"Number of lines: {count}")
+
+# Question 34: Find common characters between "hello" and "world"
+print("\nQuestion 34: Find common characters between 'hello' and 'world'")
+# Your code here
+data1 = 'hello'
+data2 = 'world'
+similar = ''
+for i in data1:
+    if (i in data2) and (i not in similar):
+       similar = similar + i
+print(f"Common characters between 'hello' and 'world' is : {similar}")
+
+# Question 35: Check if string is a valid phone number: "+1-555-123-4567"
+print("\nQuestion 35: Check if string is a valid phone number: '+1-555-123-4567'")
+# Your code here
+num = '+1-555-123-4567'
+num_split = num.split('-')
+if (num.startswith('+1')) and len(num_split) == 4:
+    if(len(num_split[1]) == 3 and
+       len(num_split[2]) == 3  and
+       len(num_split[3]) == 4):
+           print(f"Valid phone number : {num}")
+    else:
+        print(f"Not valid phone number")
+else:
+    print(f"Invalid number")
+    
+# Question 36: Extract numbers from "abc123def456ghi789"
+print("\nQuestion 36: Extract numbers from 'abc123def456ghi789'")
+# Your code here
+string = 'abc123def456ghi789'
+num = '1234567890'
+new_string = ''
+for i in string:
+    if i in num:
+        new_string = new_string + i 
+print(f"After Extract numbers from 'abc123def456ghi789' is: {new_string}")
+        
+# Question 37: Convert "snake_case" to "camelCase"
+print("\nQuestion 37: Convert 'snake_case' to 'camelCase'")
+# Your code here
+name = 'snake_case'
+name_split = name.split('_')
+case = name_split[0] + name_split[1].title()
+print(f"Convert 'snake_case' to 'camelCase is: {case}")
+
+# Question 38: Check if string is a valid palindrome ignoring case: "A man a plan a canal Panama"
+print("\nQuestion 38: Check if string is a valid palindrome ignoring case: 'A man a plan a canal Panama'")
+# Your code here
+sentence = 'A man a plan a canal Panama'
+sentence_remove = sentence.replace(' ','')
+if sentence_remove.lower() == sentence_remove[::-1].lower():
+    print(f"String is a valid palindrome")
+else:
+    print("String is not a valid palindrome")
+
+# Question 39: Find the most common word in "the quick brown fox jumps over the lazy dog"
+print("\nQuestion 39: Find the most common word in 'the quick brown fox jumps over the lazy dog'")
+# Your code here
+sentence = 'the quick brown fox jumps over the lazy dog'
+sentence_split = sentence.split()
+new_string = ''
+count = 0
+max_count = 0
+for i in sentence_split:
+    count = sentence_split.count(i)
+    if count > max_count:
+        max_count = count
+        new_string = i 
+print(f"The most common word is {new_string}")
+
+# Question 40: Generate acronym from "National Aeronautics and Space Administration"
+print("\nQuestion 40: Generate acronym from 'National Aeronautics and Space Administration'")
+# Your code here
+name = 'National Aeronautics and Space Administration'
+name_split = name.split()
+new_string = ''
+for i in name_split:
+    new_string = new_string + i[0].upper()
+print(f"acronym from 'National Aeronautics and Space Administration' is {new_string}")
+
+# Question 41: Check if string contains balanced parentheses: "((()))"
+print("\nQuestion 41: Check if string contains balanced parentheses: '((()))'")
+# Your code here
+string = '((()))'
+count = 0 
+for i in string:
+    if i == '(':
+       count = count + 1
+    elif i == ')':
+       count = count - 1             
+if count == 0:
+  print("balanced parentheses")
+else:
+  print("unbalanced parentheses")
+        
+# Question 42: Convert "hello world" to Morse code
+print("\nQuestion 42: Convert 'hello world' to Morse code")
+# Your code here
+text = 'hello world'
+morse_code = {
+    'h': '....',
+    'e': '.',
+    'l': '.-..',
+    'o': '---',
+    'w': '.--',
+    'r': '.-.',
+    'd': '-..'
+}
+result = ''
+for i in text:
+    if i == ' ':
+        result += '/ '
+    else:
+        result += morse_code[i] + ' '
+print(f"result: {morse_code}")
+
+# Question 43: Find the longest common substring between "programming" and "grammar"
+print("\nQuestion 43: Find the longest common substring between 'programming' and 'grammar'")
+# Your code here
+string1 = "programming"
+string2 = "grammar"
+longest = ""
+for i in range(len(string1)):
+    for j in range(len(string1), i, -1):
+        word = string1[i:j]
+        if word in string2:
+            if len(word) > len(longest):
+                longest = word
+print(longest)
+
+# Question 44: Check if string is a valid URL: "https://www.google.com"
+print("\nQuestion 44: Check if string is a valid URL: 'https://www.google.com'")
+# Your code here
+url = 'https://www.google.com'
+if url.startswith('https://'):
+    if '.' in url:
+        print("Valid url")
+    else:
+        print("Invalid")
+else:
+    print("Invalid url")
+
+# Question 45: Extract all words with length > 5 from "Python programming is amazing and powerful"
+print("\nQuestion 45: Extract all words with length > 5 from 'Python programming is amazing and powerful'")
+# Your code here
+sentence = 'Python programming is amazing and powerful'
+sentence_split = sentence.split()
+new_string = ''
+for i in sentence_split:
+    if len(i) > 5:
+        new_string = i
+        print(f"{new_string}")
+
+# Question 46: Convert "hello world" to Pig Latin
+print("\nQuestion 46: Convert 'hello world' to Pig Latin")
+# Your code here
+#rule: Take the first letter of each word, move it to the end, and add ay.
+#- hello → ellohay
+#- world → orldway
+string1 = 'hello world'
+string1_split = string1.split()
+new_sentence = ''
+for i in string1_split:
+    new_word = i[1:] + i[0] + "ay"
+    new_sentence = new_sentence + new_word + " "
+print(f"{new_sentence}")
+
+
+        
+
+
+
+        
