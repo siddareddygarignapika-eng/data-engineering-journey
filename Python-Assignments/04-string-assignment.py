@@ -453,11 +453,8 @@ print(longest)
 print("\nQuestion 44: Check if string is a valid URL: 'https://www.google.com'")
 # Your code here
 url = 'https://www.google.com'
-if url.startswith('https://'):
-    if '.' in url:
-        print("Valid url")
-    else:
-        print("Invalid")
+if url.startswith('https://') and url.endswith('.com'):
+    print("valid url")
 else:
     print("Invalid url")
 
@@ -490,15 +487,12 @@ print(f"{new_sentence}")
 print("\nQuestion 47: Check if string is a valid IPv4 address: '192.168.1.1'")
 # Your code here
 address = '192.168.1.1'
-number = '1234567890'
 address_split = address.split('.')
 if len(address_split) == 4:
     valid = True
     for i in address_split:
-        if i not in number :
+        if i.isdigit() == False:
             valid = False
-        else:
-            valid = True
 else:
    valid = False
 if valid:
