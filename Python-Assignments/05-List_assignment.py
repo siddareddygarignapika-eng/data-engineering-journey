@@ -159,11 +159,7 @@ print("\nQuestion 16: Find the maximum value in each sublist of [[1, 5, 3], [9, 
 # Your code here
 number= [[1, 5, 3], [9, 2, 7], [4, 8, 6]]
 for i in number:
-   max_value = i[0]
-   for j in i:
-      if j > max_value:
-         max_value = j
-   print(max_value)
+   print(max(i))
 
 # Question 17: Create a 3D list: [[[1, 2], [3, 4]], [[5, 6], [7, 8]]]
 print("\nQuestion 17: Create a 3D list: [[[1, 2], [3, 4]], [[5, 6], [7, 8]]]")
