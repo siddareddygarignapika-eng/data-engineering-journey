@@ -15,7 +15,9 @@ print(f"Minimum: {min_val}")
 # Question 1: Create a list of first 10 square numbers
 print("Question 1: Create a list of first 10 square numbers")
 # Your code here
-numbers = [1,4,9,16,25,36,49,64,81,100]
+numbers = []
+for i in range(1,11):
+   numbers.append(i * i)
 print(f"list of first 10 square numbers are: {numbers}")
 
 # Question 2: Find the sum of all even numbers in [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
@@ -56,7 +58,10 @@ print(f"The average of numbers are {avg_num}")
 # Question 6: Create a list of first 15 Fibonacci numbers
 print("\nQuestion 6: Create a list of first 15 Fibonacci numbers")
 # Your code here
-fibonacci_numbers = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610]
+fibonacci_numbers = [0,1]
+for i in range(13):
+   next_number = fibonacci_numbers[-1] + fibonacci_numbers[-2]
+   fibonacci_numbers.append(next_number)
 print(f"list of first 15 Fibonacci numbers are: {fibonacci_numbers}")
 
 # Question 7: Find the second largest number in [45, 67, 23, 89, 12, 34, 78]
