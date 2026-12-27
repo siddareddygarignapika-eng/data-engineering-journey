@@ -229,7 +229,7 @@ for i in values.keys():
   values[i] = 0 
 print(values)
 
-Question 31: Create a dictionary with boolean values: {'is_active': True, 'is_admin': False}
+#Question 31: Create a dictionary with boolean values: {'is_active': True, 'is_admin': False}
 print("\nQuestion 31: Create a dictionary with boolean values: {'is_active': True, 'is_admin': False}")
 # Your code here
 bool = {'is_active': True, 'is_admin': False}
