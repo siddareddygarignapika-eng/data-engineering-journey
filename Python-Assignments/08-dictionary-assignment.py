@@ -402,6 +402,10 @@ nest_set = {'groups':
             'categories': 
             {frozenset({'a', 'b'}), 
              frozenset({'c', 'd'})}}
-print(nest_set['groups'] | nest_set['categories'])
+new = set()
+for i in nest_set:
+  for j in nest_set[i]:
+    new.update(j)
+print(new)
 
 
