@@ -19,7 +19,9 @@ print(f"Union: {union_set}")
 # Question 1: Create a set of first 10 natural numbers
 print("Question 1: Create a set of first 10 natural numbers")
 # Your code here
-first_10_natural = {1,2,3,4,5,6,7,8,9,10}
+first_10_natural = set()
+for i in range(1,11):
+  first_10_natural.add(i)
 print(first_10_natural)
 
 # Question 2: Add element 11 to set {1, 2, 3, 4, 5}
