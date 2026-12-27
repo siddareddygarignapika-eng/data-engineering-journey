@@ -70,7 +70,9 @@ print(f"The sum of all values is {sum}")
 # Question 8: Create a dictionary with squares of numbers 1 to 5
 print("\nQuestion 8: Create a dictionary with squares of numbers 1 to 5")
 # Your code here
-squares = {1:1,2:4,3:9,4:16,5:25}
+squares = {}
+for i in range(1,6):
+  squares[i] = i * i 
 print(f"The dictionary with squares of numbers 1 to 5 is : {squares}")
 
 # Question 9: Count frequency of each character in string "hello"
