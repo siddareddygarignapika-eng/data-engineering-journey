@@ -314,6 +314,12 @@ generator_dict = {
 }
 print(generator_dict)
 
+# Question 40: Convert each generator to list
+print("\nQuestion 40: Convert each generator to list")
+# Your code here
+for i in generator_dict:
+   print(list(generator_dict[i]))
+
 # Question 41: Create a dictionary with iterator values
 print("\nQuestion 41: Create a dictionary with iterator values")
 # Your code here
