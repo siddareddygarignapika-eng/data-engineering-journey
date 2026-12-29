@@ -125,7 +125,29 @@ else:
         shipping_charge = 250
     print(f"Shipping charge to be paid: {shipping_charge}")
 
-  
+# finding 2nd higest number from the list wihtout built in function
+# list with negative numbers
+numbers = [-10, -25, -5, -40, -30]
+first = second = float('-inf')
+for i in numbers:
+  if i > first:
+    second = first
+    first = i
+  elif i > second and i!= first:
+      second = i
+print(second)
+
+# numbers = [10, 25, 5, 40 , 30]    # only positive number
+# numbers = [-10, -25, -5, -40, -30, 10,20] # both positive and -ve numbmers 0 should work but minimum 2 positive numbers
+numbers = [-10, -25, -5, -40, -30,23,45] # only -ve numnbers we need float('-inf')
+first = second = 0
+for i in numbers:
+  if i > first:
+    second = first
+    first = i
+  elif  i > second and i != first:
+    second = i
+print(second)
    
   
   
